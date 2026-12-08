@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+backend/__pycache__/
+dist/
+*.tsbuildinfo
+.env
+.env.local
